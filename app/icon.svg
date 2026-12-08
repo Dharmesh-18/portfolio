@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="ai-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10132E" />
+      <stop offset="100%" stop-color="#04071D" />
+    </linearGradient>
+    <linearGradient id="ai-accent" x1="10" y1="10" x2="54" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2CBFF" />
+      <stop offset="100%" stop-color="#CBACF9" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#ai-bg)" stroke="#CBACF9" stroke-opacity="0.4" stroke-width="2" />
+  
+  <path d="M49 11L50.8 15.2L55 17L50.8 18.8L49 23L47.2 18.8L43 17L47.2 15.2L49 11Z" fill="#CBACF9" />
+  <text x="46%" y="56%" dominant-baseline="middle" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="25" fill="url(#ai-accent)">
+    DT
+  </text>
+</svg>
