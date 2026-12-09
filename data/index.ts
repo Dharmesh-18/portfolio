@@ -153,7 +153,7 @@ export const projects = [
     des: "End-to-end RAG pipeline with document chunking, embeddings, Convex Vector Search, dynamic persona prompting, and Admin/User RBAC.",
     img: "/p1.png",
     iconLists: ["/convex.svg", "/rag.svg", "/re.svg", "/ts.svg", "/tail.svg"],
-    link: "https://chatbook-18.netlify.app", // Replace with your exact ChatBook live URL if different
+    link: "https://chat-book-18.netlify.app", // Replace with your exact ChatBook live URL if different
   },
   {
     id: 2,
